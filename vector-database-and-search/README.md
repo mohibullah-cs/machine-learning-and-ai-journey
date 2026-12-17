@@ -60,11 +60,11 @@ Installation
 
 Clone the repository:
 
-git clone https://github.com/mohibullah-cs/machine-learning-ai-journey.git
+git clone https://github.com/mohibullah-cs/machine-learning-and-ai-journey.git
 
 Navigate to the project folder:
 
-cd machine-learning-ai-journey/Vector-Database-and-Search
+cd machine-learning-and-ai-journey/Vector-Database-and-Search
 
 Install dependencies:
 
