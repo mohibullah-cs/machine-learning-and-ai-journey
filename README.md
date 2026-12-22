@@ -70,6 +70,22 @@ For AI API projects, create a ".env" file and add your Groq API key:
 GROQ_API_KEY=your_groq_api_key_here
 GROQ_MODEL=openai/gpt-oss-20b
 
+## 📚Projects
+
+1. Semantic Search Engine
+
+An information retrieval project focused on understanding search queries and finding relevant content through semantic similarity rather than relying only on exact keyword matches.
+
+Technologies: Python, NLP, Semantic Search, Vector Similarity.
+
+2. MAEVON — AI Knowledge & Research Assistant
+
+An AI-powered knowledge platform that combines document processing, semantic search, Retrieval-Augmented Generation (RAG) and AI conversations to deliver research insights with source citations.
+
+Technologies: Python, Flask, SQLite, NumPy, JavaScript, Groq API.
+
+- 🌐 Live Demo: https://maevon.onrender.com
+- 💻 GitHub: https://github.com/mohibullah-cs/MAEVON
 
 🎯 Goal
 
