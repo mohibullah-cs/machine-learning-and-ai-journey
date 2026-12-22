@@ -70,7 +70,7 @@ For AI API projects, create a ".env" file and add your Groq API key:
 GROQ_API_KEY=your_groq_api_key_here
 GROQ_MODEL=openai/gpt-oss-20b
 
-## 📚Projects
+## Projects
 
 1. Semantic Search Engine
 
