@@ -43,22 +43,3 @@ python main.py
 ## Learning Outcomes
 
 This project demonstrates practical knowledge of embeddings, vector representations, semantic similarity, information retrieval, and AI engineering fundamentals.
-
-## 📚Projects
-
-1. Semantic Search Engine
-
-An information retrieval project focused on understanding search queries and finding relevant content through semantic similarity rather than relying only on exact keyword matches.
-
-Technologies: Python, NLP, Semantic Search, Vector Similarity.
-
-2. MAEVON — AI Knowledge & Research Assistant
-
-An AI-powered knowledge platform that combines document processing, semantic search, Retrieval-Augmented Generation (RAG) and AI conversations to deliver research insights with source citations.
-
-Technologies: Python, Flask, SQLite, NumPy, JavaScript, Groq API.
-
-- 🌐 Live Demo: https://maevon.onrender.com
-- 💻 GitHub: https://github.com/mohibullah-cs/MAEVON
-
-Building practical AI solutions through continuous learning and experimentation.
